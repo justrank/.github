@@ -9,6 +9,10 @@ Built in Poland for Polish company websites and online shops. Works with WordPre
 - Free SEO tools: [justrank.it/narzedzia](https://justrank.it/narzedzia)
 - Contact: hello@justrank.it
 
+## Open source
+
+- [Rankmaxxing: SEO + GEO skills](https://github.com/justrank/seo-geo-rankmaxxing): free skills for AI agents (Claude Code, Codex, Cursor, Gemini CLI and more) that audit a website for SEO and AI search, fix it in code, and add the business to the right directories.
+
 **Profiles:** [LinkedIn](https://www.linkedin.com/company/justrank-it) · [YouTube](https://www.youtube.com/@justrankpl) · [Instagram](https://www.instagram.com/justrank.it) · [TikTok](https://www.tiktok.com/@justrank.it) · [Facebook](https://www.facebook.com/profile.php?id=61594478900626) · [Trustpilot](https://www.trustpilot.com/review/justrank.it)
 
 ---
